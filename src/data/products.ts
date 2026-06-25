@@ -47,8 +47,8 @@ export const products: Product[] = [
     format: 'Headset Mount',
     quantity: '1 Hook + Clamp',
     servings: 'Universal fit',
-    price: 9.90,
-    priceFormatted: '$9.90',
+    price: 24.90,
+    priceFormatted: '$24.90',
     images: ['/product1.jpeg', '/product1-a.jpeg', '/product1-b.jpeg', '/product1-c.jpeg'],
     short: 'A sleek under-desk hook that clears your headset off the desk and keeps your battlestation tidy.',
     description:
@@ -86,8 +86,8 @@ export const products: Product[] = [
     format: 'Headset Stand',
     quantity: '1 Stand',
     servings: '3-port USB hub',
-    price: 19.90,
-    priceFormatted: '$19.90',
+    price: 29.90,
+    priceFormatted: '$29.90',
     images: ['/product2.jpeg', '/product2-a.jpeg', '/product2-b.jpeg', '/product2-c.jpeg'],
     short: 'The centerpiece of any battlestation — a glowing RGB headset stand that doubles as a 3-port USB hub.',
     description:
@@ -126,8 +126,8 @@ export const products: Product[] = [
     format: 'Charging Dock',
     quantity: 'Charges 2 controllers',
     servings: 'LED charge indicators',
-    price: 29.90,
-    priceFormatted: '$29.90',
+    price: 34.90,
+    priceFormatted: '$34.90',
     images: ['/product3.jpeg', '/product3-a.jpeg', '/product3-b.jpeg', '/product3-c.jpeg'],
     short: 'Drop in two controllers and walk away — magnetic contacts charge both with clear LED status lights.',
     description:
