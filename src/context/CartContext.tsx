@@ -17,7 +17,7 @@ type CartAction =
   | { type: 'clear' }
   | { type: 'hydrate'; lines: CartLine[] };
 
-const STORAGE_KEY = 'driftwell-cart';
+const STORAGE_KEY = 'magicgaming-cart';
 
 function reducer(state: CartState, action: CartAction): CartState {
   switch (action.type) {

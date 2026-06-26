@@ -10,8 +10,8 @@ export default function Cart() {
     return (
       <div className="container mx-auto px-6 py-28 text-center">
         <h1 className="text-3xl md:text-4xl font-extrabold text-inkteal">Your cart is empty</h1>
-        <p className="mt-4 text-inkteal/65 text-lg">Let’s find something fun for your furry friend.</p>
-        <button onClick={() => go('/shop')} className="mt-8 px-10 py-3.5 bg-coral text-white font-semibold rounded-full shadow-lg shadow-coral/25 hover:bg-coraldark transition-colors">
+        <p className="mt-4 text-inkteal/65 text-lg">Let’s find some gear to level up your battlestation.</p>
+        <button onClick={() => go('/shop')} className="mt-8 px-10 py-3.5 bg-coral text-[#0B0B12] font-semibold rounded-full shadow-lg shadow-coral/25 hover:bg-coraldark transition-colors">
           Shop the Collection
         </button>
       </div>
@@ -24,7 +24,7 @@ export default function Cart() {
       <div className="grid lg:grid-cols-3 gap-12">
         <div className="lg:col-span-2 space-y-6">
           {items.map((item) => (
-            <div key={item.slug} className="flex gap-5 bg-white rounded-3xl p-4 shadow-sm">
+            <div key={item.slug} className="flex gap-5 bg-surface rounded-3xl p-4 shadow-sm">
               <button onClick={() => go(`/product/${item.slug}`)} className="bg-mint rounded-2xl w-28 h-28 flex-shrink-0 overflow-hidden">
                 <img src={item.product.images[0]} alt={item.product.name} className="w-full h-full object-cover" />
               </button>
@@ -54,16 +54,16 @@ export default function Cart() {
 
         {/* Summary */}
         <div>
-          <div className="bg-white rounded-3xl p-6 shadow-sm">
+          <div className="bg-surface rounded-3xl p-6 shadow-sm">
             <h2 className="text-2xl font-extrabold text-inkteal mb-5">Order Summary</h2>
-            <div className="space-y-3 text-inkteal/75 border-b border-mint pb-5">
+            <div className="space-y-3 text-inkteal/75 border-b border-line pb-5">
               <div className="flex justify-between"><span className="text-inkteal/55">Subtotal ({count} items)</span><span>${subtotal.toFixed(2)}</span></div>
               <div className="flex justify-between"><span className="text-inkteal/55">Shipping</span><span className="text-teal font-semibold">Free</span></div>
             </div>
             <div className="flex justify-between py-5 text-xl font-extrabold text-inkteal">
               <span>Total</span><span>${subtotal.toFixed(2)}</span>
             </div>
-            <button onClick={() => go('/checkout')} className="w-full px-8 py-4 bg-coral text-white font-semibold rounded-full shadow-lg shadow-coral/25 hover:bg-coraldark transition-colors">
+            <button onClick={() => go('/checkout')} className="w-full px-8 py-4 bg-coral text-[#0B0B12] font-semibold rounded-full shadow-lg shadow-coral/25 hover:bg-coraldark transition-colors">
               Proceed to Checkout
             </button>
             <div className="mt-5 space-y-2 text-inkteal/65 text-sm">

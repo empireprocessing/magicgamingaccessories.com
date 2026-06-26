@@ -6,7 +6,7 @@ import { STORE } from '../data/products';
 import { VisaIcon, MastercardIcon, AmexIcon, DiscoverIcon, CvcIcon } from '../components/PaymentIcons';
 
 const inputClass =
-  'w-full px-4 py-3 rounded-xl border border-mint bg-white text-inkteal focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/30 placeholder:text-inkteal/35';
+  'w-full px-4 py-3 rounded-xl border border-line bg-surface text-inkteal focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/30 placeholder:text-inkteal/35';
 const labelClass = 'block text-sm font-semibold text-inkteal/80 mb-2';
 
 function AddressFields({ prefix }: { prefix: string }) {
@@ -54,7 +54,7 @@ export default function Checkout() {
           Your order has been received. A confirmation and tracking number will be sent to your email.
           Products are shipped within 3–5 business days via USPS.
         </p>
-        <button onClick={() => go('/')} className="mt-8 px-10 py-3.5 bg-coral text-white font-semibold rounded-full shadow-lg shadow-coral/25 hover:bg-coraldark transition-colors">
+        <button onClick={() => go('/')} className="mt-8 px-10 py-3.5 bg-coral text-[#0B0B12] font-semibold rounded-full shadow-lg shadow-coral/25 hover:bg-coraldark transition-colors">
           Back to Home
         </button>
       </div>
@@ -65,7 +65,7 @@ export default function Checkout() {
     return (
       <div className="container mx-auto px-6 py-28 text-center">
         <h1 className="text-3xl md:text-4xl font-extrabold text-inkteal">Your cart is empty</h1>
-        <button onClick={() => go('/shop')} className="mt-8 px-10 py-3.5 bg-coral text-white font-semibold rounded-full hover:bg-coraldark transition-colors">Shop Now</button>
+        <button onClick={() => go('/shop')} className="mt-8 px-10 py-3.5 bg-coral text-[#0B0B12] font-semibold rounded-full hover:bg-coraldark transition-colors">Shop Now</button>
       </div>
     );
   }
@@ -76,7 +76,7 @@ export default function Checkout() {
       <form onSubmit={handleSubmit} className="grid lg:grid-cols-3 gap-12">
         <div className="lg:col-span-2 space-y-10">
           {/* Contact */}
-          <section className="bg-white rounded-3xl p-6 shadow-sm">
+          <section className="bg-surface rounded-3xl p-6 shadow-sm">
             <h2 className="text-2xl font-extrabold text-inkteal mb-5">Contact</h2>
             <div className="grid sm:grid-cols-2 gap-4">
               <div><label className={labelClass}>Email</label><input required type="email" name="email" className={inputClass} placeholder="you@email.com" /></div>
@@ -85,13 +85,13 @@ export default function Checkout() {
           </section>
 
           {/* Billing */}
-          <section className="bg-white rounded-3xl p-6 shadow-sm">
+          <section className="bg-surface rounded-3xl p-6 shadow-sm">
             <h2 className="text-2xl font-extrabold text-inkteal mb-5">Billing Address</h2>
             <AddressFields prefix="billing" />
           </section>
 
           {/* Delivery */}
-          <section className="bg-white rounded-3xl p-6 shadow-sm">
+          <section className="bg-surface rounded-3xl p-6 shadow-sm">
             <div className="flex items-center justify-between mb-5">
               <h2 className="text-2xl font-extrabold text-inkteal">Delivery Address</h2>
             </div>
@@ -103,7 +103,7 @@ export default function Checkout() {
           </section>
 
           {/* Payment */}
-          <section className="bg-white rounded-3xl p-6 shadow-sm">
+          <section className="bg-surface rounded-3xl p-6 shadow-sm">
             <h2 className="text-2xl font-extrabold text-inkteal mb-2">Payment</h2>
             <p className="text-inkteal/65 mb-5">Billed as <span className="text-inkteal font-semibold">{STORE.domain}</span></p>
 
@@ -163,9 +163,9 @@ export default function Checkout() {
 
         {/* Summary */}
         <div>
-          <div className="bg-white rounded-3xl p-6 shadow-sm sticky top-28">
+          <div className="bg-surface rounded-3xl p-6 shadow-sm sticky top-28">
             <h2 className="text-2xl font-extrabold text-inkteal mb-5">Order Summary</h2>
-            <div className="space-y-4 border-b border-mint pb-5">
+            <div className="space-y-4 border-b border-line pb-5">
               {items.map((item) => (
                 <div key={item.slug} className="flex gap-3">
                   <div className="bg-mint rounded-xl w-16 h-16 flex-shrink-0 overflow-hidden">
@@ -179,7 +179,7 @@ export default function Checkout() {
                 </div>
               ))}
             </div>
-            <div className="space-y-3 text-inkteal/75 py-5 border-b border-mint">
+            <div className="space-y-3 text-inkteal/75 py-5 border-b border-line">
               <div className="flex justify-between"><span className="text-inkteal/55">Subtotal ({count} items)</span><span>${subtotal.toFixed(2)}</span></div>
               <div className="flex justify-between"><span className="text-inkteal/55">Shipping</span><span className="text-teal font-semibold">Free</span></div>
             </div>
@@ -189,7 +189,7 @@ export default function Checkout() {
             <button
               type="submit"
               disabled={!agreed}
-              className="w-full px-8 py-4 bg-coral text-white font-semibold rounded-full shadow-lg shadow-coral/25 hover:bg-coraldark transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
+              className="w-full px-8 py-4 bg-coral text-[#0B0B12] font-semibold rounded-full shadow-lg shadow-coral/25 hover:bg-coraldark transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
             >
               Place Order · ${subtotal.toFixed(2)}
             </button>

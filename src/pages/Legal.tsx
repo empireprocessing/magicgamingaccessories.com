@@ -29,7 +29,7 @@ export function TermsConditions() {
       <H>Products and Pricing</H>
       <p>All pricing, promotions, and product offers are displayed directly on our Shop Page. Please refer to the Shop section of the website for the most up-to-date information on product availability, pricing, and special offers. Product photos are illustrative; colors may differ slightly due to screen settings and specifications may vary slightly between batches.</p>
       <H>Product Use &amp; Safety</H>
-      <p>Our products are accessories for pets. As with any pet product, please supervise your pet during initial use, follow the care instructions provided, and remove any item that becomes worn or damaged. Pawnova is not responsible for misuse of products.</p>
+      <p>Our products are gaming accessories. Please follow the setup and care instructions provided, unplug any powered item before cleaning, and discontinue use of any item that becomes worn or damaged. Magic Gaming Accessories is not responsible for misuse of products.</p>
       <H>Shipping Policy</H>
       <p>Orders are processed within one (1) business day and typically arrive in 5–7 business days for U.S. shipments, and 7–14 business days for international orders, depending on destination and courier availability.</p>
       <H>Refund Policy</H>

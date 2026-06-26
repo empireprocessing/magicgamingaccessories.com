@@ -1,29 +1,32 @@
-# Pawnova — Design System (Playful Pet Brand)
+# Magic Gaming Accessories — Design System (Neon RGB Gaming Brand)
 
-A friendly, soft, modern pet-brand aesthetic on a LIGHT background. Cheerful and approachable.
+A bold, techy gaming-brand aesthetic on a DARK near-black background with vivid neon RGB accents. Energetic and high-contrast — built for a battlestation vibe.
 
 ## Palette
-- Background mint: `#EAF7F1` (`bg-mint`)
-- Cards / surfaces: white `#FFFFFF`
-- Primary teal: `#0FB5A3` (`text-teal` / `bg-teal`), dark `#0C9486` (`tealdark`)
-- Accent coral: `#FF7A59` (`coral`), dark `#F2613F` (`coraldark`)
-- Text: friendly dark-teal `#173A35` (`inkteal`), with `/70`, `/60`, `/50` opacity tiers for muted text
+- Background (deep space-black): `#0B0B12` (`bg-night`), secondary `#121120` (`bg-night2`)
+- Card / surfaces: `#15131F` (`bg-surface`), raised `#1C1930` (`bg-surface2`)
+- Hairline borders: `#2A2740` (`border-line`), neon hairlines `border-teal/30`–`/40`
+- Primary neon magenta/violet: `#B026FF` (`text-teal` / `bg-teal`), dark `#8A1FCC` (`tealdark`)
+- Secondary electric cyan: `#22D3EE` (`coral`), dark `#06B6D4` (`coraldark`)
+- Text: off-white `#F2F0FF` (`inkteal`), with `/70`, `/65`, `/55` opacity tiers for muted text
+- NOTE: legacy token names (`teal`, `coral`, `mint`, `inkteal`) are remapped to the neon dark theme so existing components reuse them. `mint` = dark `#121120`.
 
 ## Typography
-- Single family: **Poppins** (rounded, friendly), weights 400–800
+- Display / headings & wordmark: **Orbitron** (`font-display`), techy, often `uppercase`, weights 600–900
+- Body: **Inter** (`font-body` / `font-sans`), weights 400–800
 - Headings: bold/extrabold, no serif, no italics
-- `font-display` / `font-body` / `font-sans` all map to Poppins
 
 ## Shapes & components
-- Very rounded: cards `rounded-3xl` (and `rounded-[2.5rem]` for hero CTA), images `rounded-2xl`, inputs `rounded-xl`
-- Buttons: pill shaped (`rounded-full`); primary = coral with soft shadow, secondary = white/mint with teal text
-- Badges: pill `rounded-full` (coral "Most Loved")
-- Soft shadows (`shadow-sm`, `shadow-xl shadow-teal/10`); subtle borders `border-mint` / `border-teal/10`
-- Variant pills on product page: teal-filled when selected, white/mint outline otherwise
-- Icons: lucide-react, paw-print wordmark mark, mint rounded icon tiles
+- Rounded: cards `rounded-3xl` (hero/CTA `rounded-[2rem]`/`rounded-[2.5rem]`), images `rounded-2xl`, inputs `rounded-xl`
+- Buttons: pill shaped (`rounded-full`); primary = cyan `bg-coral` with DARK text `text-[#0B0B12]` + `shadow-neoncyan`; secondary = `bg-surface2` with `border-teal/40` and inkteal text
+- Badges: pill `rounded-full`, cyan fill with dark text ("Most Popular")
+- Neon glow: `shadow-neon` (magenta) / `shadow-neoncyan` (cyan); ambient blurred radial glows (`bg-teal/20 blur-[120px]`) behind hero/CTA
+- Cards on dark use `border border-line` (hover `border-teal/50`) for definition instead of soft drop shadows
+- Variant pills on product page: magenta-filled when selected, surface outline otherwise
+- Icons: lucide-react (Gamepad2 wordmark mark, Zap, Cpu, Trophy, Package), dark rounded icon tiles with `border-teal/30`
 
 ## Wordmark
-"Paw" in inkteal + "nova" in teal, preceded by a coral PawPrint icon, `font-extrabold`.
+"Magic" in inkteal + "Gaming" in neon magenta (`text-teal`), preceded by a cyan Gamepad2 icon with a glow, `font-display font-extrabold uppercase`.
 
 ## Imagery
-Bright cheerful product photography on soft mint/white backgrounds, natural light; lifestyle shots feature happy dogs/cats actually using the product. No text/logos on product shots.
+Photorealistic product photography on a dark studio background with neon magenta/cyan rim lighting and RGB glow. Lifestyle shots feature a dark battlestation desk lit by RGB. No text/logos on product shots.

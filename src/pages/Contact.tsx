@@ -3,7 +3,7 @@ import { Mail, Phone, MapPin, Clock, CheckCircle2 } from 'lucide-react';
 import { STORE } from '../data/products';
 
 const inputClass =
-  'w-full px-4 py-3 rounded-xl border border-mint bg-white text-inkteal focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/30 placeholder:text-inkteal/35';
+  'w-full px-4 py-3 rounded-xl border border-line bg-surface text-inkteal focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/30 placeholder:text-inkteal/35';
 const labelClass = 'block text-sm font-semibold text-inkteal/80 mb-2';
 
 export default function Contact() {
@@ -21,7 +21,7 @@ export default function Contact() {
         <h1 className="text-4xl md:text-6xl font-extrabold text-inkteal">Contact Us</h1>
         <div className="mt-5 h-1.5 w-16 bg-coral rounded-full mx-auto" />
         <p className="mt-6 text-lg text-inkteal/65 max-w-2xl mx-auto">
-          Questions about your order, a product, or which accessory is right for your pet? Our team replies within 24 hours.
+          Questions about your order, a product, or which accessory is right for your setup? Our team replies within 24 hours.
         </p>
       </div>
 
@@ -62,7 +62,7 @@ export default function Contact() {
         </div>
 
         {/* Form */}
-        <div className="bg-white rounded-3xl p-8 shadow-sm">
+        <div className="bg-surface rounded-3xl p-8 shadow-sm">
           {sent ? (
             <div className="text-center py-10">
               <CheckCircle2 className="w-14 h-14 text-teal mx-auto" />
@@ -75,7 +75,7 @@ export default function Contact() {
               <div><label className={labelClass}>Email</label><input required type="email" name="email" className={inputClass} placeholder="you@email.com" /></div>
               <div><label className={labelClass}>Order Number (optional)</label><input name="order" className={inputClass} placeholder="#000000" /></div>
               <div><label className={labelClass}>Message</label><textarea required name="message" rows={5} className={inputClass} placeholder="How can we help?" /></div>
-              <button type="submit" className="w-full px-8 py-4 bg-coral text-white font-semibold rounded-full shadow-lg shadow-coral/25 hover:bg-coraldark transition-colors">
+              <button type="submit" className="w-full px-8 py-4 bg-coral text-[#0B0B12] font-semibold rounded-full shadow-lg shadow-coral/25 hover:bg-coraldark transition-colors">
                 Send Message
               </button>
             </form>

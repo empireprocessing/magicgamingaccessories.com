@@ -81,7 +81,7 @@ export const products: Product[] = [
   },
   {
     slug: 'product-2',
-    name: 'Voltgrid RGB Headset Stand + USB Hub',
+    name: 'RGB Headset Stand + USB Hub',
     tagline: 'Weighted RGB headset stand with a built-in 3-port USB hub',
     format: 'Headset Stand',
     quantity: '1 Stand',
@@ -91,7 +91,7 @@ export const products: Product[] = [
     images: ['/product2.jpeg', '/product2-a.jpeg', '/product2-b.jpeg', '/product2-c.jpeg'],
     short: 'The centerpiece of any battlestation — a glowing RGB headset stand that doubles as a 3-port USB hub.',
     description:
-      'Give your headset the throne it deserves. The Voltgrid RGB Headset Stand anchors your desk with a heavy weighted base and a sculpted vertical post that cradles any over-ear headset. The illuminated RGB base cycles through vivid lighting modes with a single touch-control tap, syncing your gear to your setup’s vibe. Built into the base is a 3-port USB hub so you can plug in your mouse, controller or charging cable right where you need it — one cable to your PC powers it all.',
+      'Give your headset the throne it deserves. The RGB Headset Stand anchors your desk with a heavy weighted base and a sculpted vertical post that cradles any over-ear headset. The illuminated RGB base cycles through vivid lighting modes with a single touch-control tap, syncing your gear to your setup’s vibe. Built into the base is a 3-port USB hub so you can plug in your mouse, controller or charging cable right where you need it — one cable to your PC powers it all.',
     benefits: [
       'Displays your headset like a centerpiece',
       'Touch-control RGB cycles vivid lighting modes',
@@ -113,7 +113,7 @@ export const products: Product[] = [
       { label: 'Base', value: 'Weighted, anti-tip' },
       { label: 'Fits', value: 'All over-ear headsets' },
     ],
-    inBox: ['1 Voltgrid RGB Headset Stand', '1 USB cable'],
+    inBox: ['1 RGB Headset Stand', '1 USB cable'],
     materials: 'ABS and aluminum post on a weighted base with a frosted RGB LED diffuser ring and an integrated 3-port USB 2.0 hub.',
     dimensions: 'Approx. 28 cm tall; weighted base approx. 11 cm diameter.',
     care: 'Wipe with a dry cloth. Do not submerge the base — it contains electronics. Unplug before cleaning around the USB ports.',
@@ -202,8 +202,8 @@ export const products: Product[] = [
 export const getProductBySlug = (slug: string) => products.find((p) => p.slug === slug);
 
 export const STORE = {
-  name: 'Voltgrid',
-  tagline: 'Gaming Accessories',
+  name: 'Magic Gaming Accessories',
+  tagline: 'RGB Gaming Gear',
   domain: 'magicgamingaccessories.com',
   company: 'Eliopi LLC',
   address: '1975 E Ridge RD, Layton, UT 84040',

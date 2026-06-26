@@ -5,8 +5,8 @@ export default {
     extend: {
       colors: {
         // Deep space-black base
-        base: '#0B0B12',
-        base2: '#121120',
+        night: '#0B0B12',
+        night2: '#121120',
         // Glassy dark surfaces
         surface: '#15131F',
         surface2: '#1C1930',

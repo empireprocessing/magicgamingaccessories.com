@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useParams } from 'react-router-dom';
-import { Star, Minus, Plus, ShieldCheck, Truck, RotateCcw, Heart, ChevronDown, Check, Package, AlertCircle } from 'lucide-react';
+import { Star, Minus, Plus, ShieldCheck, Truck, RotateCcw, Zap, ChevronDown, Check, Package, AlertCircle } from 'lucide-react';
 import { getProductBySlug, products } from '../data/products';
 import { reviewsBySlug } from '../data/reviews';
 import { useGo } from '../components/Layout';
@@ -35,7 +35,7 @@ export default function Product() {
     return (
       <div className="container mx-auto px-6 py-32 text-center">
         <h1 className="text-3xl font-bold text-inkteal">Product not found</h1>
-        <button onClick={() => go('/shop')} className="mt-6 px-8 py-3 bg-coral text-white font-semibold rounded-full">Back to Shop</button>
+        <button onClick={() => go('/shop')} className="mt-6 px-8 py-3 bg-coral text-[#0B0B12] font-semibold rounded-full">Back to Shop</button>
       </div>
     );
   }
@@ -45,10 +45,10 @@ export default function Product() {
   const allChosen = product.variants.every((v) => selected[v.type]);
 
   const faqs = [
-    { q: 'Is it safe for my pet?', a: 'Yes. Every Pawnova accessory is made from durable, non-toxic, pet-safe materials. As with any pet product, we recommend supervising your pet during the first few uses.' },
-    { q: 'What sizes and colors are available?', a: `This product comes in ${product.variants.map((v) => `${v.type.toLowerCase()}s: ${v.options.join(', ')}`).join('; ')}. Choose your options above before adding to cart.` },
+    { q: 'How is it powered and set up?', a: 'Every Magic Gaming accessory is built for a clean plug-and-play setup. Powered items run off a single USB cable, and everything you need is in the box — check the "What\'s in the box" list and the included instructions.' },
+    { q: 'What options are available?', a: `This product comes in ${product.variants.map((v) => `${v.type.toLowerCase()}s: ${v.options.join(', ')}`).join('; ')}. Choose your options above before adding to cart.` },
     { q: 'How do I clean it?', a: product.care },
-    { q: 'Is it suitable for both dogs and cats?', a: 'Most of our accessories work beautifully for both dogs and cats. Check the specifications panel for the recommended use of this particular product.' },
+    { q: 'Is it compatible with my gear?', a: 'Our accessories are designed for universal compatibility with most gaming setups. Check the specifications panel above for the exact fit, ports and platform support of this particular product.' },
     { q: 'What is your return policy?', a: 'We offer a 30-day return window from the date you receive your order. Contact us for an RMA and we’ll make it right.' },
   ];
 
@@ -61,7 +61,7 @@ export default function Product() {
       <div className="grid md:grid-cols-2 gap-12">
         {/* Gallery */}
         <div>
-          <div className="bg-white rounded-3xl p-4 shadow-sm">
+          <div className="bg-surface rounded-3xl p-4 shadow-sm">
             <div className="bg-mint rounded-2xl aspect-square flex items-center justify-center overflow-hidden">
               <img src={product.images[active]} alt={product.name} className="w-full h-full object-cover" />
             </div>
@@ -71,7 +71,7 @@ export default function Product() {
               <button
                 key={img}
                 onClick={() => setActive(i)}
-                className={`rounded-2xl p-1 bg-white aspect-square overflow-hidden border-2 ${active === i ? 'border-teal' : 'border-transparent hover:border-teal/30'}`}
+                className={`rounded-2xl p-1 bg-surface aspect-square overflow-hidden border-2 ${active === i ? 'border-teal' : 'border-transparent hover:border-teal/30'}`}
               >
                 <div className="bg-mint rounded-xl w-full h-full overflow-hidden">
                   <img src={img} alt={`${product.name} view ${i + 1}`} className="w-full h-full object-cover" />
@@ -113,7 +113,7 @@ export default function Product() {
                       className={`px-4 py-2 rounded-full text-sm font-medium border-2 transition-colors ${
                         selected[v.type] === opt
                           ? 'bg-teal text-white border-teal'
-                          : 'bg-white text-inkteal/70 border-mint hover:border-teal/40'
+                          : 'bg-surface text-inkteal/70 border-line hover:border-teal/40'
                       }`}
                     >
                       {opt}
@@ -126,7 +126,7 @@ export default function Product() {
 
           {/* Qty + add */}
           <div className="mt-8 flex flex-wrap items-center gap-4">
-            <div className="flex items-center bg-white rounded-full border border-mint">
+            <div className="flex items-center bg-surface rounded-full border border-line">
               <button onClick={() => setQty((q) => Math.max(1, q - 1))} className="px-4 py-3 text-inkteal/60 hover:text-teal" aria-label="Decrease quantity">
                 <Minus className="w-4 h-4" />
               </button>
@@ -138,7 +138,7 @@ export default function Product() {
             <button
               onClick={() => allChosen && add(product.slug, qty)}
               disabled={!allChosen}
-              className="flex-1 min-w-[12rem] px-8 py-4 bg-coral text-white font-semibold rounded-full shadow-lg shadow-coral/25 hover:bg-coraldark transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
+              className="flex-1 min-w-[12rem] px-8 py-4 bg-coral text-[#0B0B12] font-semibold rounded-full shadow-lg shadow-coral/25 hover:bg-coraldark transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
             >
               Add to Cart
             </button>
@@ -146,7 +146,7 @@ export default function Product() {
           <button
             onClick={() => { if (allChosen) { add(product.slug, qty); go('/checkout'); } }}
             disabled={!allChosen}
-            className="mt-3 w-full px-8 py-4 bg-white text-teal font-semibold rounded-full border-2 border-teal hover:bg-teal hover:text-white transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
+            className="mt-3 w-full px-8 py-4 bg-surface text-teal font-semibold rounded-full border-2 border-teal hover:bg-teal hover:text-white transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
           >
             Buy It Now
           </button>
@@ -156,11 +156,11 @@ export default function Product() {
             <span className="flex items-center gap-2"><Truck className="w-4 h-4 text-teal" /> Free tracked USPS shipping</span>
             <span className="flex items-center gap-2"><RotateCcw className="w-4 h-4 text-teal" /> 30-day returns</span>
             <span className="flex items-center gap-2"><ShieldCheck className="w-4 h-4 text-teal" /> Secure encrypted checkout</span>
-            <span className="flex items-center gap-2"><Heart className="w-4 h-4 text-teal" /> Pet-safe materials</span>
+            <span className="flex items-center gap-2"><Zap className="w-4 h-4 text-teal" /> Plug-and-play setup</span>
           </div>
 
           {/* Benefits */}
-          <div className="mt-8 border-t border-mint pt-6">
+          <div className="mt-8 border-t border-line pt-6">
             <h3 className="text-inkteal font-bold text-xl mb-3">Why you’ll love it</h3>
             <ul className="space-y-2">
               {product.benefits.map((b) => (
@@ -180,9 +180,9 @@ export default function Product() {
           <p className="text-inkteal/75 text-lg leading-relaxed">{product.description}</p>
 
           <h3 className="text-2xl font-bold text-inkteal mt-10 mb-4">Specifications</h3>
-          <div className="bg-white rounded-2xl overflow-hidden shadow-sm">
+          <div className="bg-surface rounded-2xl overflow-hidden shadow-sm">
             {product.specs.map((sp) => (
-              <div key={sp.label} className="px-5 py-3 border-b border-mint last:border-0 flex justify-between gap-4">
+              <div key={sp.label} className="px-5 py-3 border-b border-line last:border-0 flex justify-between gap-4">
                 <span className="text-inkteal/60">{sp.label}</span>
                 <span className="text-inkteal font-medium text-right">{sp.value}</span>
               </div>
@@ -208,7 +208,7 @@ export default function Product() {
         </div>
 
         <aside>
-          <div className="bg-white rounded-3xl p-6 shadow-sm sticky top-28">
+          <div className="bg-surface rounded-3xl p-6 shadow-sm sticky top-28">
             <h3 className="text-inkteal font-bold text-xl mb-4">At a glance</h3>
             <dl className="space-y-3 text-inkteal/75">
               <div className="flex justify-between gap-4"><dt className="text-inkteal/50">Type</dt><dd>{product.format}</dd></div>
@@ -216,12 +216,12 @@ export default function Product() {
               <div className="flex justify-between gap-4"><dt className="text-inkteal/50">Best for</dt><dd className="text-right">{product.servings}</dd></div>
               <div className="flex justify-between gap-4"><dt className="text-inkteal/50">Ships from</dt><dd>USA</dd></div>
             </dl>
-            <ul className="mt-5 pt-5 border-t border-mint space-y-2 text-inkteal/75 text-sm">
+            <ul className="mt-5 pt-5 border-t border-line space-y-2 text-inkteal/75 text-sm">
               {product.features.map((f) => (
                 <li key={f} className="flex items-center gap-2"><Check className="w-4 h-4 text-teal" /> {f}</li>
               ))}
             </ul>
-            <p className="mt-5 pt-5 border-t border-mint text-inkteal/50 text-xs flex items-start gap-2">
+            <p className="mt-5 pt-5 border-t border-line text-inkteal/50 text-xs flex items-start gap-2">
               <AlertCircle className="w-4 h-4 text-coral flex-shrink-0 mt-0.5" />
               Colors may differ slightly due to screen settings; specifications may vary slightly.
             </p>
@@ -234,7 +234,7 @@ export default function Product() {
         <h2 className="text-2xl md:text-3xl font-extrabold text-inkteal mb-6">Frequently Asked</h2>
         <div className="space-y-3">
           {faqs.map((f, i) => (
-            <div key={f.q} className="bg-white rounded-2xl px-5 shadow-sm">
+            <div key={f.q} className="bg-surface rounded-2xl px-5 shadow-sm">
               <button onClick={() => setFaqOpen(faqOpen === i ? null : i)} className="w-full flex items-center justify-between py-5 text-left">
                 <span className="text-inkteal font-semibold">{f.q}</span>
                 <ChevronDown className={`w-5 h-5 text-teal transition-transform ${faqOpen === i ? 'rotate-180' : ''}`} />
@@ -249,7 +249,7 @@ export default function Product() {
       {reviews.length > 0 && (
         <div className="mt-20">
           <div className="flex items-center gap-4 mb-8">
-            <h2 className="text-2xl md:text-3xl font-extrabold text-inkteal">Happy Pet Parents</h2>
+            <h2 className="text-2xl md:text-3xl font-extrabold text-inkteal">What Gamers Say</h2>
             <div className="flex items-center gap-2">
               <Stars rating={Math.round(avg)} />
               <span className="text-inkteal/55 text-sm">{avg.toFixed(1)} / 5</span>
@@ -257,7 +257,7 @@ export default function Product() {
           </div>
           <div className="grid md:grid-cols-2 gap-6">
             {reviews.map((r) => (
-              <div key={r.name + r.date} className="bg-white rounded-3xl p-6 shadow-sm">
+              <div key={r.name + r.date} className="bg-surface rounded-3xl p-6 shadow-sm">
                 <div className="flex items-center justify-between">
                   <Stars rating={r.rating} />
                   <span className="text-inkteal/45 text-sm">{r.date}</span>
@@ -282,7 +282,7 @@ export default function Product() {
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
           {products.filter((p) => p.slug !== product.slug).map((p) => (
             <button key={p.slug} onClick={() => go(`/product/${p.slug}`)} className="group text-center">
-              <div className="bg-white rounded-3xl p-3 shadow-sm hover:shadow-xl hover:shadow-teal/10 transition-shadow">
+              <div className="bg-surface rounded-3xl p-3 shadow-sm hover:shadow-xl hover:shadow-teal/10 transition-shadow">
                 <div className="bg-mint rounded-2xl h-52 overflow-hidden">
                   <img src={p.images[0]} alt={p.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                 </div>
