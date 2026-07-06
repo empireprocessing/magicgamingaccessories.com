@@ -210,5 +210,5 @@ export const STORE = {
   phone: '+1 (435) 264-8967',
   phoneRaw: '+14352648967',
   email: 'admin@eliopi.com',
-  returnAddress: '200 Continental Drive, Newark, DE 19713, United States',
+  returnAddress: '1175 Baker St, Costa Mesa, CA 92626, United States',
 };
