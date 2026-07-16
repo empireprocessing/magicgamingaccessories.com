@@ -3,7 +3,7 @@ import { Lock, CheckCircle2 } from 'lucide-react';
 import { useGo } from '../components/Layout';
 import { useCart } from '../context/CartContext';
 import { STORE } from '../data/products';
-import { VisaIcon, MastercardIcon, AmexIcon, DiscoverIcon, CvcIcon } from '../components/PaymentIcons';
+import { VisaIcon, MastercardIcon, CvcIcon } from '../components/PaymentIcons';
 
 const inputClass =
   'w-full px-4 py-3 rounded-xl border border-line bg-surface text-inkteal focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/30 placeholder:text-inkteal/35';
@@ -115,8 +115,6 @@ export default function Checkout() {
                   <div className="absolute right-3 top-1/2 -translate-y-1/2 flex items-center gap-1">
                     <VisaIcon width={40} height={25} />
                     <MastercardIcon width={40} height={25} />
-                    <AmexIcon width={40} height={25} />
-                    <DiscoverIcon width={40} height={25} />
                   </div>
                 </div>
               </div>

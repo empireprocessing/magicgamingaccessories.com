@@ -100,7 +100,7 @@ export function ReturnPolicy() {
 export function RefundPolicy() {
   return (
     <LegalLayout title="Refund Policy">
-      <p>We accept Visa, MasterCard, American Express and Discover. Payment can only be made using a credit or debit card. Payment is deducted upon order confirmation, and you will not be charged an amount exceeding what you approved at checkout.</p>
+      <p>We accept Visa and MasterCard. Payment can only be made using a credit or debit card. Payment is deducted upon order confirmation, and you will not be charged an amount exceeding what you approved at checkout.</p>
       <p>You are entitled to a 30-day refund policy. This period begins from the date you receive your order. You may return a product within 30 days of receiving it, provided it is in the same condition as received and in its original packaging.</p>
       <p>If you wish to return one or more purchased products, please contact us:<br />Phone: {PHONE}<br />Email: {EMAIL} (we reply within 24 hours)</p>
     </LegalLayout>
