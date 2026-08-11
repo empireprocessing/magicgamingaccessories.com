@@ -29,6 +29,16 @@ export function MastercardIcon({ width = 40, height = 25, className }: IconProps
   );
 }
 
+export function DiscoverIcon({ width = 40, height = 25, className }: IconProps) {
+  return (
+    <svg width={width} height={height} viewBox="0 0 750 471" xmlns="http://www.w3.org/2000/svg" className={className} role="img" aria-label="Discover">
+      <path d="M750,40c0,-22.077 -17.923,-40 -40,-40l-670,0c-22.077,0 -40,17.923 -40,40l0,391c0,22.077 17.923,40 40,40l670,0c22.077,0 40,-17.923 40,-40l0,-391Z" fill="rgb(244,244,244)" />
+      <circle cx="608" cy="235" r="88" fill="rgb(246,130,31)" />
+      <text x="50" y="266" fontFamily="Arial, Helvetica, sans-serif" fontWeight="700" fontSize="88" fill="rgb(35,35,35)" letterSpacing="-2">DISCOVER</text>
+    </svg>
+  );
+}
+
 export function CvcIcon({ width = 24, height = 16, className }: IconProps) {
   return (
     <svg width={width} height={height} viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg" className={className}>
@@ -47,6 +57,7 @@ export function PaymentRow({ size = 'footer' }: { size?: 'footer' | 'checkout' }
     <div className="flex items-center gap-2">
       <VisaIcon width={w} height={h} />
       <MastercardIcon width={w} height={h} />
+      <DiscoverIcon width={w} height={h} />
     </div>
   );
 }
